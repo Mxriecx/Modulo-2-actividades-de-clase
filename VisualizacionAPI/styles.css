@@ -1,0 +1,96 @@
+ body {
+     font-family: Arial, sans-serif;
+     background: #f0f4f8;
+     text-align: center;
+     padding: 20px;
+ }
+
+h1 {
+  text-align: center;
+  font-size: 2.8rem;
+  font-family: "Georgia", serif;
+  color: #2c3e50;
+  margin: 30px 0;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #bdc3c7;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+
+
+ button {
+     padding: 12px 25px;
+     margin: 10px;
+     border: none;
+     border-radius: 8px;
+     font-size: 16px;
+     font-weight: bold;
+     cursor: pointer;
+     transition: background 0.3s ease, transform 0.2s ease;
+ }
+
+ #boton1 {
+     background: #4CAF50;
+     color: white;
+ }
+
+ #boton1:hover {
+     background: #45a049;
+     transform: scale(1.05);
+ }
+
+ #botonSalir {
+     background: #f44336;
+     color: white;
+ }
+
+ #botonSalir:hover {
+     background: #d32f2f;
+     transform: scale(1.05);
+ }
+
+ #peliculas {
+     margin-top: 30px;
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+     gap: 20px;
+     opacity: 1;
+     transition: opacity 1s ease;
+ }
+
+ #peliculas.oculto {
+     opacity: 0;
+ }
+
+ #peliculas div {
+     background: white;
+     border-radius: 12px;
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+     padding: 15px;
+     text-align: center;
+     transition: transform 0.3s ease;
+ }
+
+ #peliculas div:hover {
+     transform: translateY(-5px);
+ }
+
+ #peliculas img {
+     max-width: 100%;
+     border-radius: 8px;
+ }
+
+ footer {
+  position: fixed;       /* Fijo en la pantalla */
+  bottom: 0;             /* Pegado abajo */
+  left: 0;
+  width: 100%;           /* Ocupar todo el ancho */
+  background-color: #222;
+  color: #f1f1f1;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+  font-style: italic;
+  border-top: 2px solid #444;
+}
